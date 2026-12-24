@@ -1,0 +1,3 @@
+period=249, timer calls=60, button: ON, ON, OFF
+counter wrap: 59 ticks ignored, 60 ticks accepted
+PASS 1

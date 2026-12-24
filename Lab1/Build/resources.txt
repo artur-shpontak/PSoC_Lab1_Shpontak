@@ -1,0 +1,13 @@
+cyfitter.h
+#define Pin_ISR__0__PORT 0u
+#define Pin_ISR__0__SHIFT 2u
+#define Pin_LED__0__PORT 1u
+#define Pin_LED__0__SHIFT 6u
+#define Pin_Main__0__PORT 0u
+#define Pin_Main__0__SHIFT 3u
+#define Pin_Button__0__PORT 0u
+#define Pin_Button__0__SHIFT 7u
+#define CYDEV_BCLK__SYSCLK__HZ 6000000U
+
+cyfitter_cfg.c / SCB
+CY_SET_REG32((void *)(CYREG_CLK_DIVIDER_A00), 0x8000002Fu);
